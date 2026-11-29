@@ -1112,10 +1112,12 @@ summary::-webkit-details-marker {
 }
 .marquee-group {
   flex-shrink: 0;
+  min-width: 100vw;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 12px;
-  padding-right: 12px;
+  padding-inline: 20px;
 }
 .marquee-group > span {
   font-family: "DM Mono", monospace;
@@ -1887,16 +1889,18 @@ summary::-webkit-details-marker {
     transition: none !important;
   }
   .marquee-row {
-    overflow-x: auto;
-    scrollbar-width: thin;
+    overflow: visible;
   }
   .marquee-group[aria-hidden="true"] {
     display: none;
   }
   .marquee-group {
-    padding: 0 16px;
+    flex: 0 0 100%;
+    min-width: 0;
+    flex-wrap: wrap;
   }
   .marquee-track {
+    width: 100%;
     transform: none !important;
   }
   .floating-tag {

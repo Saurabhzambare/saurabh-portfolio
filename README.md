@@ -21,7 +21,7 @@ The page follows this order: opening, About, projects, journey and McDonald’s 
 - `src/styles/portfolio.css`: responsive layout, floating hero labels and moving skill rows.
 - `public/`: actual project report screenshots and the model-evaluation figure.
 
-The three skill rows loop in alternating directions, pause on hover or keyboard focus, and share a pause control. Reduced-motion preferences stop animated movement and leave the skills available as scrollable rows. Native disclosure controls expand journey chapters and experience roles. Case studies use a modal dialog with Escape, focus restoration and background scroll locking.
+The three skill rows include every tool from the technical skill cards, span the viewport, loop in alternating directions, pause on hover or keyboard focus, and share a pause control. Reduced-motion preferences stop animated movement and display the skills in full-width rows that wrap on smaller screens. Native disclosure controls expand journey chapters and experience roles. Case studies use a modal dialog with Escape, focus restoration and background scroll locking.
 
 ## Evidence and publication boundaries
 

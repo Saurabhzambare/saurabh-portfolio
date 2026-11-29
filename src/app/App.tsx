@@ -699,9 +699,9 @@ function Courses() {
   );
 }
 const marqueeRows = [
-  ["Python", "SQL", "Excel", "Power BI", "DAX", "Power Query", "Tableau"],
-  ["pandas", "scikit-learn", "BigQuery", "dbt", "SQLite", "Data Validation"],
-  ["React", "Django", "PostgreSQL", "Git", "GitHub", "Docker", "REST APIs"],
+  ["Python", ...skills[0].tools],
+  [...skills[1].tools.filter((tool) => tool !== "Python"), ...skills[2].tools],
+  [...skills[3].tools, ...skills[4].tools],
 ];
 function Skills() {
   const [paused, setPaused] = useState(false);
@@ -737,7 +737,7 @@ function Skills() {
             className={`marquee-row row-${i}`}
             key={i}
             tabIndex={0}
-            aria-label={`Skill row ${i + 1}. Focus to pause.`}
+            aria-label={`Skill row ${i + 1}.${reduced ? "" : " Focus to pause."}`}
           >
             <div className="marquee-track">
               {[0, 1, 2, 3].map((copy) => (
