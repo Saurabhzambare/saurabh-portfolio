@@ -937,10 +937,38 @@ summary::-webkit-details-marker {
   font-size: 0.9rem;
 }
 .roles {
+  position: relative;
+  padding-left: 36px;
+}
+.roles::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 27px;
+  bottom: 27px;
+  width: 3px;
+  background: var(--cyan);
+}
+.role {
+  position: relative;
+  min-width: 0;
   border: 1px solid var(--ink);
 }
+.role::before {
+  content: "";
+  position: absolute;
+  left: -35px;
+  top: 27px;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--ink);
+  background: var(--cream);
+}
+.role[open]::before {
+  background: var(--cyan);
+}
 .role + .role {
-  border-top: 1px solid var(--ink);
+  margin-top: 20px;
 }
 .role summary {
   padding: 20px;
