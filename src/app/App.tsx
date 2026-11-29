@@ -264,10 +264,14 @@ function About() {
       />
       <div className="about-grid">
         <Reveal className="photo-wrap">
-          <div className="photo-placeholder">
-            <UserRound strokeWidth={0.8} aria-hidden="true" />
-            <span>Your photo</span>
-          </div>
+          <img
+            className="profile-photo"
+            src={asset("saurabh-profile.png")}
+            alt="Saurabh Zambare"
+            width="800"
+            height="800"
+            loading="lazy"
+          />
           <p className="photo-caption">SAURABH ZAMBARE · VADODARA, INDIA</p>
         </Reveal>
         <Reveal className="about-copy">

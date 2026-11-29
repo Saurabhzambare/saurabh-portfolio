@@ -31,6 +31,6 @@ Dataset findings, held-out model results and software checks are distinguished f
 
 ## Content still to complete
 
-The About section intentionally uses a photo placeholder. Add a selected photograph when ready. Email and résumé download buttons are omitted until an address and final résumé are supplied.
+The About section uses Saurabh’s supplied profile photograph. Email and résumé download buttons are omitted until an address and final résumé are supplied.
 
 The courses list is curated from confirmed training, not an automatic LinkedIn sync or a claim that every LinkedIn credential has been reconciled. Ongoing learning is labelled. Add other LinkedIn courses, verified issuers, completion dates and credential URLs to the `courses` array. A credential button appears only when its `url` is provided.

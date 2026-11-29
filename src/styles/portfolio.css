@@ -517,32 +517,13 @@ li::marker {
 .photo-wrap {
   padding-top: 8px;
 }
-.photo-placeholder {
-  height: 345px;
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
   border: var(--line);
   box-shadow: 6px 6px 0 var(--ink);
-  background: #e7e3db;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: center;
-  overflow: hidden;
-  position: relative;
-}
-.photo-placeholder svg {
-  width: 240px;
-  height: 265px;
-  color: #8c8a83;
-  margin-bottom: 25px;
-}
-.photo-placeholder > span {
-  position: absolute;
-  bottom: 20px;
-  background: var(--cream);
-  border: 1px solid var(--ink);
-  padding: 6px 20px;
-  font-family: "DM Mono", monospace;
-  font-size: 0.8rem;
 }
 .photo-caption {
   font-family: "DM Mono", monospace;
@@ -1333,9 +1314,6 @@ summary::-webkit-details-marker {
     grid-template-columns: 270px 1fr;
     gap: 45px;
   }
-  .photo-placeholder {
-    height: 320px;
-  }
   .skill-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1466,12 +1444,6 @@ summary::-webkit-details-marker {
   .about-grid {
     grid-template-columns: 220px 1fr;
     gap: 30px;
-  }
-  .photo-placeholder {
-    height: 270px;
-  }
-  .photo-placeholder svg {
-    width: 190px;
   }
   .about-copy .lead {
     font-size: 1.05rem;
@@ -1694,9 +1666,6 @@ summary::-webkit-details-marker {
   .photo-wrap {
     width: 235px;
     max-width: 90%;
-  }
-  .photo-placeholder {
-    height: 260px;
   }
   .photo-caption {
     font-size: 0.65rem;
