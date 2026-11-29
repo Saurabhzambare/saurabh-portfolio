@@ -820,9 +820,6 @@ function Contact() {
             </a>
             <p>Data Analysis & Reporting</p>
           </div>
-          <External href="https://github.com/Sridattasai18/Neo-folio">
-            Based on Neo-folio · MIT
-          </External>
           <a href="#home">Back to top</a>
         </footer>
       </div>
