@@ -18,10 +18,10 @@ The page follows this order: opening, About, projects, journey and McDonald’s 
 
 - `src/app/data/portfolio.ts`: projects, journey, experience, education, courses, skills and interpersonal capabilities.
 - `src/app/App.tsx`: sections, navigation, case-study dialogs and filters.
-- `src/styles/portfolio.css`: responsive layout, floating hero labels and moving skill rows.
+- `src/styles/portfolio.css`: responsive layout, floating hero labels and skill cards.
 - `public/`: actual project report screenshots and the model-evaluation figure.
 
-The three skill rows include every tool from the technical skill cards, span the viewport, loop in alternating directions, pause on hover or keyboard focus, and share a pause control. Reduced-motion preferences stop animated movement and display the skills in full-width rows that wrap on smaller screens. Native disclosure controls expand journey chapters and experience roles. Case studies use a modal dialog with Escape, focus restoration and background scroll locking.
+Technical skills appear in detailed cards with project evidence and links. Native disclosure controls expand journey chapters and experience roles. Case studies use a modal dialog with Escape, focus restoration and background scroll locking.
 
 ## Evidence and publication boundaries
 

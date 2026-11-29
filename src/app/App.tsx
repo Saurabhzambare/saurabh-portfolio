@@ -13,8 +13,6 @@ import {
   Linkedin,
   MapPin,
   Menu,
-  Pause,
-  Play,
   Plus,
   Sparkles,
   UserRound,
@@ -702,14 +700,7 @@ function Courses() {
     </section>
   );
 }
-const marqueeRows = [
-  ["Python", ...skills[0].tools],
-  [...skills[1].tools.filter((tool) => tool !== "Python"), ...skills[2].tools],
-  [...skills[3].tools, ...skills[4].tools],
-];
 function Skills() {
-  const [paused, setPaused] = useState(false);
-  const reduced = useReducedMotion();
   return (
     <section id="skills" className="section skills-section">
       <div className="shell heading-row">
@@ -718,46 +709,6 @@ function Skills() {
           title="Skills, with work behind them."
           description="Tools I apply in projects, and the people skills I bring to a team."
         />
-        <button
-          className="button motion-control"
-          onClick={() => setPaused(!paused)}
-          aria-pressed={paused}
-          disabled={!!reduced}
-        >
-          {paused || reduced ? <Play size={16} /> : <Pause size={16} />}
-          {reduced
-            ? "Reduced motion enabled"
-            : paused
-              ? "Resume movement"
-              : "Pause movement"}
-        </button>
-      </div>
-      <div
-        className={`marquee-band ${paused ? "paused" : ""}`}
-        aria-label="Applied technical skills"
-      >
-        {marqueeRows.map((row, i) => (
-          <div
-            className={`marquee-row row-${i}`}
-            key={i}
-            tabIndex={0}
-            aria-label={`Skill row ${i + 1}.${reduced ? "" : " Focus to pause."}`}
-          >
-            <div className="marquee-track">
-              {[0, 1, 2, 3].map((copy) => (
-                <div
-                  key={copy}
-                  className="marquee-group"
-                  aria-hidden={copy > 0 ? true : undefined}
-                >
-                  {row.map((t) => (
-                    <span key={t}>{t}</span>
-                  ))}
-                </div>
-              ))}
-            </div>
-          </div>
-        ))}
       </div>
       <div className="shell">
         <div className="skill-grid">

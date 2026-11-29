@@ -140,8 +140,7 @@ li::marker {
   gap: 24px;
 }
 .heading-row > .text-link,
-.heading-row > .route-label,
-.heading-row > .motion-control {
+.heading-row > .route-label {
   margin-bottom: 37px;
 }
 .text-link {
@@ -1067,68 +1066,9 @@ summary::-webkit-details-marker {
 .course-card .text-link {
   margin-top: 20px;
 }
-/* Moving skills and evidence */
+/* Skills and evidence */
 .skills-section {
   padding-bottom: 96px;
-}
-.marquee-band {
-  padding-block: 14px 32px;
-  overflow: hidden;
-  margin-bottom: 30px;
-}
-.marquee-row {
-  overflow: hidden;
-  display: flex;
-  padding-block: 6px;
-  --direction: normal;
-}
-.marquee-row.row-1 {
-  --direction: reverse;
-}
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: marquee 30s linear infinite;
-  animation-direction: var(--direction);
-}
-.marquee-group {
-  flex-shrink: 0;
-  min-width: 100vw;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding-inline: 20px;
-}
-.marquee-group > span {
-  font-family: "DM Mono", monospace;
-  border: 1px solid var(--ink);
-  box-shadow: 2px 2px 0 var(--ink);
-  padding: 8px 16px;
-  background: var(--paper);
-  font-size: 0.8rem;
-  white-space: nowrap;
-}
-.row-1 .marquee-group > span {
-  background: #d7f0f1;
-}
-.marquee-band.paused .marquee-track,
-.marquee-band:hover .marquee-track,
-.marquee-band:focus-within .marquee-track {
-  animation-play-state: paused;
-}
-.motion-control {
-  font-size: 0.7rem;
-  white-space: nowrap;
-}
-.motion-control:disabled {
-  opacity: 0.7;
-  box-shadow: none;
-}
-@keyframes marquee {
-  to {
-    transform: translateX(-25%);
-  }
 }
 .skill-grid {
   display: grid;
@@ -1433,8 +1373,7 @@ summary::-webkit-details-marker {
     gap: 0;
   }
   .heading-row > .text-link,
-  .heading-row > .route-label,
-  .heading-row > .motion-control {
+  .heading-row > .route-label {
     margin-bottom: 28px;
     margin-top: -12px;
   }
@@ -1856,21 +1795,6 @@ summary::-webkit-details-marker {
   *:after {
     animation: none !important;
     transition: none !important;
-  }
-  .marquee-row {
-    overflow: visible;
-  }
-  .marquee-group[aria-hidden="true"] {
-    display: none;
-  }
-  .marquee-group {
-    flex: 0 0 100%;
-    min-width: 0;
-    flex-wrap: wrap;
-  }
-  .marquee-track {
-    width: 100%;
-    transform: none !important;
   }
   .floating-tag {
     transform: none !important;
