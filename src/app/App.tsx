@@ -496,7 +496,7 @@ function Projects() {
 }
 function Journey() {
   return (
-    <section id="journey" className="shell section">
+    <section id="journey" className="career-column journey-section">
       <div className="heading-row">
         <Heading
           label="My journey"
@@ -543,7 +543,7 @@ function Journey() {
 }
 function Experience() {
   return (
-    <section id="experience" className="shell section">
+    <section id="experience" className="career-column experience-section">
       <Heading
         label="Professional experience"
         title="Responsibility, earned along the way."
@@ -885,8 +885,10 @@ export default function App() {
         <Hero />
         <About />
         <Projects />
-        <Journey />
-        <Experience />
+        <div className="shell section career-grid">
+          <Journey />
+          <Experience />
+        </div>
         <Education />
         <Courses />
         <Skills />

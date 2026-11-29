@@ -763,6 +763,67 @@ li::marker {
   font-size: 0.8rem;
 }
 /* Journey */
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 44px;
+}
+.career-column {
+  min-width: 0;
+}
+.career-column h2 {
+  font-size: clamp(2rem, 3.4vw, 2.8rem);
+}
+.career-column .heading-row {
+  display: block;
+}
+.career-column .route-label {
+  display: block;
+  margin: -12px 0 30px;
+}
+.career-grid .journey-timeline:before {
+  left: 9px;
+}
+.career-grid .journey-entry {
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 0 16px;
+}
+.career-grid .journey-date {
+  grid-column: 2;
+  padding: 0 0 10px;
+  text-align: left;
+  font-size: 0.875rem;
+}
+.career-grid .journey-marker {
+  grid-column: 1;
+  grid-row: 2;
+  left: 1px;
+}
+.career-grid .journey-card {
+  grid-column: 2;
+  min-width: 0;
+}
+.career-grid .experience-panel {
+  padding: 24px;
+}
+.career-grid .company-heading {
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.career-grid .company-heading h3 {
+  font-size: 1.65rem;
+}
+.career-grid .tenure {
+  width: 100%;
+  margin-left: 74px;
+}
+@media (max-width: 1000px) {
+  .career-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 56px;
+  }
+}
 .route-label {
   white-space: nowrap;
   font-size: 0.75rem;

@@ -14,7 +14,7 @@ GitHub Actions builds and deploys pushes to `main` using GitHub Pages. The Vite 
 
 ## Content and structure
 
-The page follows this order: opening, About, projects, vertical journey, McDonald’s experience, education, certifications and courses, skills, contact.
+The page follows this order: opening, About, projects, journey and McDonald’s experience, education, certifications and courses, skills, contact. Journey and experience share two columns on wide screens and stack on smaller screens. Journey dates sit above their chapter cards; both sections retain their expand/collapse controls and navigation anchors.
 
 - `src/app/data/portfolio.ts`: projects, journey, experience, education, courses, skills and interpersonal capabilities.
 - `src/app/App.tsx`: sections, navigation, case-study dialogs and filters.
